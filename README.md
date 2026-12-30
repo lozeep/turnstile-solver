@@ -1,5 +1,9 @@
 # turnstile-solver
 
+[☕ Buy me a coffee](https://t.me/xrocket?start=inv_SRAOIRsSoUUH68F)
+
+---
+
 Cloudflare Turnstile token solver built on `nodriver` + a real Chrome instance.
 One warm browser per site, re-navigation per token, so the Cloudflare clearance
 cookie survives while every widget starts from a clean DOM.
